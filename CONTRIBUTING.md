@@ -10,7 +10,7 @@ Please be respectful and constructive in all interactions. We welcome contributo
 
 ### Prerequisites
 
-- Go 1.25.5 or later
+- Go 1.26.12 or later
 - golangci-lint
 - Access to test infrastructure (ClickHouse, Vault) for integration testing
 
