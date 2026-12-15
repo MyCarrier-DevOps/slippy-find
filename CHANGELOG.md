@@ -8,6 +8,10 @@
 
 ### Security
 
+- Go is pinned to the patch version `1.26.12` in `go.mod`, `ci.yml` and `mutation.yml`, replacing
+  the minor-level pin `1.26` from v0.8.2: the standard library fix for GO-2026-7051 and
+  GO-2026-7052 needs at least 1.26.12, and with a minor pin setup-go can pick an older cached
+  patch. The next 1.26.x security release needs the same three lines changed.
 - `setup-slippy-find` verifies the downloaded binary against the release's `checksums.txt`. It
   fails the step and removes the download when that file cannot be fetched, has no single
   well-formed entry for the binary, or does not match it (DEVOPS-364).
